@@ -1,10 +1,5 @@
 <img src="./header.svg" width="100%" alt="Anshuman Behera — Frontend Engineer to GenAI Developer"/>
 
-<p>
-I spent <b>5+ years</b> shipping production interfaces in <b>Angular</b> and <b>React</b>.
-Now I'm pointing that same eye for structure at <b>GenAI</b>: model behavior, orchestration, and agentic systems that a real user can actually click through.
-</p>
-
 <img src="./focus.svg" width="100%" alt="Now exploring Forward Deployed Engineering. Focus: LLM workflows, model and API integration, agentic systems, AI infrastructure"/>
 
 <p align="center">
