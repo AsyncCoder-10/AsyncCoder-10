@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0F14"/>
+      <stop offset="1" stop-color="#0F1A14"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00E676"/>
+      <stop offset="1" stop-color="#00B0FF"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00E676" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#00E676" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1E2A24"/>
+    </pattern>
+    <style>
+      .name{font:800 64px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#F0FFF4;letter-spacing:-1px}
+      .role{font:500 22px 'Segoe UI',Helvetica,Arial,sans-serif;fill:#9BB5A6}
+      .mono{font:600 14px 'JetBrains Mono',Consolas,Menlo,monospace}
+      .chip{fill:#121C17;stroke:#1F3A2B}
+      .edge{fill:none;stroke:#2A4A3A;stroke-width:1.4}
+      .pulse{fill:none;stroke:url(#accent);stroke-width:2;stroke-dasharray:10 190;animation:flow 3s linear infinite}
+      .pulse.b{animation-delay:-1s}.pulse.c{animation-delay:-2s}
+      .node{fill:#0B0F14;stroke:#00E676;stroke-width:2;animation:blink 2.4s ease-in-out infinite}
+      .n2{animation-delay:-.6s}.n3{animation-delay:-1.2s}.n4{animation-delay:-1.8s}
+      .cursor{animation:caret 1s steps(1) infinite}
+      .fade{animation:in .9s ease-out both}
+      .d1{animation-delay:.15s}.d2{animation-delay:.4s}.d3{animation-delay:.65s}
+      @keyframes flow{to{stroke-dashoffset:-200}}
+      @keyframes blink{0%,100%{fill:#0B0F14}50%{fill:#00E676}}
+      @keyframes caret{50%{opacity:0}}
+      @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+      .edge{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.6s ease-out .3s forwards}
+      .node,.hub{transform-box:fill-box;transform-origin:center;animation:pop .5s cubic-bezier(.3,1.6,.5,1) both, blink 2.4s ease-in-out 2.5s infinite}
+      .node{animation-delay:1s,2.5s}.n2{animation-delay:1.15s,3.1s}.n3{animation-delay:1.3s,3.7s}.n4{animation-delay:1.5s,4.3s}
+      .hub{animation:pop .6s cubic-bezier(.3,1.6,.5,1) 1.8s both}
+      .pulse{opacity:0;animation:show 0s 2.2s forwards, flow 3s linear 2.2s infinite}
+      .pulse.b{animation-delay:2.2s,1.2s}.pulse.c{animation-delay:2.2s,.2s}
+      .win{animation:in .7s ease-out .1s both}
+      @keyframes draw{to{stroke-dashoffset:0}}
+      @keyframes pop{from{transform:scale(0)}to{transform:scale(1)}}
+      @keyframes show{to{opacity:1}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="380" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="380" rx="18" fill="url(#dots)"/>
+  <circle cx="930" cy="190" r="260" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="379" rx="18" fill="none" stroke="#1C2B23"/>
+
+  <!-- left: identity -->
+  <g class="fade d1">
+    <text x="70" y="92" class="mono" fill="#00E676">~/anshuman $ <tspan fill="#9BB5A6">git checkout -b genai</tspan><tspan class="cursor" fill="#00E676"> ▋</tspan></text>
+  </g>
+  <g class="fade d2">
+    <text x="66" y="175" class="name">Anshuman Behera</text>
+    <rect x="70" y="196" width="120" height="4" rx="2" fill="url(#accent)"/>
+    <text x="70" y="238" class="role">Frontend Engineer  <tspan fill="#00E676">→</tspan>  GenAI Developer</text>
+  </g>
+  <g class="fade d3">
+    <rect class="chip" x="70" y="272" width="150" height="34" rx="17"/>
+    <text x="145" y="294" class="mono" fill="#C8E6D2" text-anchor="middle">5+ yrs frontend</text>
+    <rect class="chip" x="232" y="272" width="168" height="34" rx="17"/>
+    <text x="316" y="294" class="mono" fill="#C8E6D2" text-anchor="middle">LLMs · agents</text>
+    <rect class="chip" x="412" y="272" width="168" height="34" rx="17"/>
+    <text x="496" y="294" class="mono" fill="#C8E6D2" text-anchor="middle">M.Tech AI &amp; ML</text>
+  </g>
+
+  <!-- right: UI → model network -->
+  <g transform="translate(760,70)">
+    <g class="win">
+    <rect x="0" y="70" width="120" height="100" rx="10" fill="#101814" stroke="#2A4A3A"/>
+    <circle cx="14" cy="84" r="3.5" fill="#FF5F56"/><circle cx="26" cy="84" r="3.5" fill="#FFBD2E"/><circle cx="38" cy="84" r="3.5" fill="#27C93F"/>
+    <rect x="14" y="100" width="70" height="7" rx="3" fill="#2A4A3A"/>
+    <rect x="14" y="114" width="92" height="7" rx="3" fill="#1F3A2B"/>
+    <rect x="14" y="128" width="54" height="7" rx="3" fill="#1F3A2B"/>
+    <rect x="14" y="146" width="40" height="14" rx="7" fill="#00E676" opacity=".85"/>
+    <text x="60" y="198" class="mono" fill="#6B8A78" text-anchor="middle">interface</text></g>
+
+    <!-- edges -->
+    <path class="edge" pathLength="1" d="M120 120 L200 40 M120 120 L200 120 M120 120 L200 200 M200 40 L300 80 M200 40 L300 160 M200 120 L300 80 M200 120 L300 160 M200 200 L300 80 M200 200 L300 160 M300 80 L380 120 M300 160 L380 120"/>
+    <path class="pulse"   d="M120 120 L200 40 L300 80 L380 120"/>
+    <path class="pulse b" d="M120 120 L200 120 L300 160 L380 120"/>
+    <path class="pulse c" d="M120 120 L200 200 L300 80 L380 120"/>
+
+    <!-- nodes -->
+    <circle class="node"    cx="200" cy="40"  r="10"/>
+    <circle class="node n2" cx="200" cy="120" r="10"/>
+    <circle class="node n3" cx="200" cy="200" r="10"/>
+    <circle class="node n4" cx="300" cy="80"  r="10"/>
+    <circle class="node"    cx="300" cy="160" r="10"/>
+    <circle class="hub" cx="380" cy="120" r="16" fill="#00E676"/>
+    <text x="380" y="125" class="mono" fill="#0B0F14" text-anchor="middle">AI</text>
+    <text x="250" y="250" class="mono" fill="#6B8A78" text-anchor="middle">orchestration · agents</text>
+  </g>
+</svg>

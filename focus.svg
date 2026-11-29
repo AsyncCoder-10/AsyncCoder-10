@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#16241C"/></pattern>
+    <radialGradient id="glow" cx="0.15" cy="0.5" r="0.6"><stop offset="0" stop-color="#00E676" stop-opacity=".18"/><stop offset="1" stop-color="#00E676" stop-opacity="0"/></radialGradient>
+    <style>
+      .mono{font-family:'JetBrains Mono',Consolas,Menlo,monospace}
+      .sans{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+      .lbl{font-size:13px;font-weight:700;fill:#00E676;letter-spacing:3px}
+      .big{font-size:34px;font-weight:800;fill:#F0FFF4;letter-spacing:-.5px}
+      .sub{font-size:16px;fill:#8FA89A}
+      .t{font-size:19px;font-weight:700;fill:#F0FFF4}
+      .d{font-size:14px;fill:#7F988A}
+      .n{font-size:12px;fill:#2F5A43;font-weight:700}
+
+      /* light tracing the spotlight border */
+      .trace{fill:none;stroke:#00E676;stroke-width:2;stroke-dasharray:180 2280;stroke-linecap:round;animation:trace 6s linear infinite}
+      @keyframes trace{to{stroke-dashoffset:-2460}}
+
+      /* pulsing live dot */
+      .ring{fill:none;stroke:#00E676;stroke-width:2;transform-origin:center;transform-box:fill-box;animation:ring 1.8s ease-out infinite}
+      @keyframes ring{from{transform:scale(1);opacity:.9}to{transform:scale(3);opacity:0}}
+
+      /* typing reveal of FDE title */
+      .type{animation:type 3.2s steps(30) infinite alternate}
+      @keyframes type{0%{width:0}60%,100%{width:560px}}
+      .caret{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+
+      /* cards light up in sequence */
+      .card{fill:#0E1511;stroke:#1A2E22;animation:lit 8s ease-in-out infinite}
+      .k2{animation-delay:2s}.k3{animation-delay:4s}.k4{animation-delay:6s}
+      @keyframes lit{0%,30%,100%{stroke:#1A2E22}10%,20%{stroke:#00E676}}
+      .ic{fill:none;stroke:#00E676;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+    <clipPath id="typeclip"><rect class="type" x="0" y="-40" width="560" height="60"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="400" rx="18" fill="#0A0D0B"/>
+  <rect width="1200" height="400" rx="18" fill="url(#dots)"/>
+  <rect x=".5" y=".5" width="1199" height="399" rx="18" fill="none" stroke="#18261E"/>
+
+  <!-- ===== FDE spotlight ===== -->
+  <g transform="translate(40,36)">
+    <rect width="1120" height="140" rx="14" fill="#0D1410"/>
+    <rect width="1120" height="140" rx="14" fill="url(#glow)"/>
+    <rect width="1120" height="140" rx="14" fill="none" stroke="#1F3A2B"/>
+    <rect class="trace" width="1120" height="140" rx="14"/>
+
+    <circle cx="34" cy="38" r="5" fill="#00E676"/>
+    <circle class="ring" cx="34" cy="38" r="5"/>
+    <text x="52" y="43" class="mono lbl">NOW EXPLORING</text>
+
+    <g transform="translate(28,92)" clip-path="url(#typeclip)">
+      <text class="sans big">Forward Deployed Engineering</text>
+    </g>
+    <text x="28" y="122" class="sans sub">Taking GenAI from prototype to production, embedded right next to the people who use it.</text>
+
+    <g transform="translate(940,40)" class="mono">
+      <rect width="150" height="60" rx="10" fill="#0A0D0B" stroke="#1F3A2B"/>
+      <text x="75" y="26" font-size="12" fill="#5E7D6B" text-anchor="middle">status</text>
+      <text x="75" y="46" font-size="15" font-weight="700" fill="#00E676" text-anchor="middle">deploying<tspan class="caret">_</tspan></text>
+    </g>
+  </g>
+
+  <!-- ===== four focus cards ===== -->
+  <g transform="translate(40,204)">
+    <rect class="card" width="262" height="160" rx="12"/>
+    <text x="238" y="30" class="mono n" text-anchor="end">01</text>
+    <g class="ic" transform="translate(22,18)"><path d="M3 6h22v14H10l-5 4v-4H3z"/><path d="M8 11h12M8 15h7"/></g>
+    <text x="22" y="92" class="sans t">LLM Workflows</text>
+    <text x="22" y="118" class="sans d">Prompt design and</text>
+    <text x="22" y="138" class="sans d">AI-integrated frontend UX</text>
+  </g>
+  <g transform="translate(326,204)">
+    <rect class="card k2" width="262" height="160" rx="12"/>
+    <text x="238" y="30" class="mono n" text-anchor="end">02</text>
+    <g class="ic" transform="translate(22,18)"><path d="M3 9h9M3 19h9M12 5v18M19 14h7M16 8a6 6 0 0 1 0 12"/></g>
+    <text x="22" y="92" class="sans t">Model + API</text>
+    <text x="22" y="118" class="sans d">Wiring GenAI models into</text>
+    <text x="22" y="138" class="sans d">real products, end to end</text>
+  </g>
+  <g transform="translate(612,204)">
+    <rect class="card k3" width="262" height="160" rx="12"/>
+    <text x="238" y="30" class="mono n" text-anchor="end">03</text>
+    <g class="ic" transform="translate(22,18)"><circle cx="14" cy="5" r="4"/><circle cx="5" cy="23" r="4"/><circle cx="23" cy="23" r="4"/><path d="M12 9l-5 10M16 9l5 10M9 23h10"/></g>
+    <text x="22" y="92" class="sans t">Agentic Systems</text>
+    <text x="22" y="118" class="sans d">Orchestration a real user</text>
+    <text x="22" y="138" class="sans d">can actually click through</text>
+  </g>
+  <g transform="translate(898,204)">
+    <rect class="card k4" width="262" height="160" rx="12"/>
+    <text x="238" y="30" class="mono n" text-anchor="end">04</text>
+    <g class="ic" transform="translate(22,18)"><rect x="3" y="3" width="22" height="8" rx="2"/><rect x="3" y="17" width="22" height="8" rx="2"/><path d="M8 7h.01M8 21h.01M14 11v6"/></g>
+    <text x="22" y="92" class="sans t">AI Infrastructure</text>
+    <text x="22" y="118" class="sans d">GenAI architecture,</text>
+    <text x="22" y="138" class="sans d">plus an M.Tech in AI &amp; ML</text>
+  </g>
+</svg>

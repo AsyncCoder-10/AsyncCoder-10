@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110">
+  <defs>
+    <style>
+      .m{font:600 15px 'JetBrains Mono',Consolas,Menlo,monospace;fill:#8FA89A}
+      .bar{fill:#00E676;transform-box:fill-box;transform-origin:bottom;animation:eq 1.4s ease-in-out infinite}
+      .b2{animation-delay:-.2s}.b3{animation-delay:-.4s}.b4{animation-delay:-.6s}.b5{animation-delay:-.8s}.b6{animation-delay:-1s}.b7{animation-delay:-1.2s}
+      @keyframes eq{0%,100%{transform:scaleY(.25)}50%{transform:scaleY(1)}}
+    </style>
+  </defs>
+  <rect width="1200" height="110" rx="18" fill="#0A0D0B"/>
+  <rect x=".5" y=".5" width="1199" height="109" rx="18" fill="none" stroke="#18261E"/>
+
+  <!-- signal bars, like a model "thinking" -->
+  <g transform="translate(330,38)">
+    <rect class="bar"    x="0"  y="0" width="4" height="34" rx="2"/>
+    <rect class="bar b2" x="9"  y="0" width="4" height="34" rx="2"/>
+    <rect class="bar b3" x="18" y="0" width="4" height="34" rx="2"/>
+    <rect class="bar b4" x="27" y="0" width="4" height="34" rx="2"/>
+    <rect class="bar b5" x="36" y="0" width="4" height="34" rx="2"/>
+  </g>
+  <text x="600" y="61" class="m" text-anchor="middle">building interfaces where <tspan fill="#00E676">humans</tspan> and <tspan fill="#00E676">models</tspan> meet</text>
+  <g transform="translate(830,38)">
+    <rect class="bar b3" x="0"  y="0" width="4" height="34" rx="2"/>
+    <rect class="bar b4" x="9"  y="0" width="4" height="34" rx="2"/>
+    <rect class="bar b5" x="18" y="0" width="4" height="34" rx="2"/>
+    <rect class="bar b6" x="27" y="0" width="4" height="34" rx="2"/>
+    <rect class="bar b7" x="36" y="0" width="4" height="34" rx="2"/>
+  </g>
+</svg>
